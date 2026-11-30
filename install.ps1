@@ -18,6 +18,8 @@ $Files = @(
     'clockin-reminder.ps1',
     'schedule.json',
     'launch.vbs',
+    'edit-schedule.ps1',
+    '设置提醒时间.bat',
     'install.ps1',
     'uninstall.ps1',
     '启动打卡助手.bat',
@@ -94,7 +96,8 @@ if (@($live).Count) {
 }
 
 Write-Host ''
-Write-Host '装好了。到点会在屏幕右下角弹出提醒卡片；改时间用记事本编辑：' -ForegroundColor Cyan
-Write-Host "  $TargetDir\schedule.json    （改完双击「停止打卡助手.bat」再双击「启动打卡助手.bat」）"
-Write-Host '想卸载：在程序目录双击「uninstall.ps1」所在的卸载脚本，或运行 uninstall.ps1 -Purge'
+Write-Host '装好了。到点会在屏幕右下角弹出提醒卡片。' -ForegroundColor Cyan
+Write-Host '改时间：双击程序目录里的「设置提醒时间.bat」，可视化增删、保存后自动重启生效。' -ForegroundColor Cyan
+Write-Host "  程序目录：$TargetDir"
+Write-Host '想卸载：在程序目录双击「卸载打卡助手.bat」，或运行 uninstall.ps1 -Purge'
 Write-Host ''
