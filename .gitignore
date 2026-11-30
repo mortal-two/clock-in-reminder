@@ -1,0 +1,5 @@
+# 运行时的本地文件，不进仓库
+state.json
+clockin.pid
+poke.flag
+*.log

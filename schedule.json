@@ -1,0 +1,14 @@
+{
+  "alwaysVisible": false,
+  "catchUpMinutes": 90,
+  "snoozeMinutes": 10,
+  "slots": [
+    { "days": [1, 2, 3, 4, 5], "time": "08:10", "label": "上午到岗打卡" },
+    { "days": [1, 2, 3, 4, 5], "time": "11:30", "label": "午休前打卡" },
+    { "days": [1, 2, 3, 4, 5], "time": "12:30", "label": "午休结束打卡" },
+    { "days": [1, 2, 3, 4, 5], "time": "18:30", "label": "下班离岗打卡" },
+    { "days": [6], "time": "08:10", "label": "周六上午到岗打卡" },
+    { "days": [6], "time": "18:30", "label": "周六下班离岗打卡" }
+  ],
+  "_说明": "days 里 0=周日 1=周一 2=周二 3=周三 4=周四 5=周五 6=周六；time 用 24 小时制 HH:mm；alwaysVisible=true 时右下角常驻实时时钟；catchUpMinutes=开机/休眠错过提醒后还允许补弹的分钟数；snoozeMinutes=右键「稍后提醒我」的间隔"
+}
